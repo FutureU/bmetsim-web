@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Work order · BmetSim</title>
+  <meta name="description" content="A BMET training simulation: work a patient monitor repair from work order to record, in the browser.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1C2452">
+  <link rel="stylesheet" href="css/site.css">
+  <script type="module" src="js/workorder.js"></script>
+</head>
+<body>
+  <header>
+    <div class="dusk-band">
+      <div class="top">
+        <a class="brand" href="./" aria-label="BmetSim home"><span class="lit">B</span>met<span class="lit">S</span>im</a>
+        <span class="top-note">Training simulation</span>
+      </div>
+    </div>
+    <ol class="stages" id="stages" aria-label="Work order steps"></ol>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <div class="wrap"><p class="muted">Loading the work order…</p></div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>Training simulation. Not for clinical use.</strong></p>
+      <p>An independent student project, not affiliated with or endorsed by Philips or any hospital or manufacturer. Product names are trademarks of their owners and are used only to name the equipment being described.</p>
+      <p>Readings and limits are cited to the manufacturer's service guide and standards. <a href="sources.html">Sources</a></p>
+      <p>Progress is saved in this browser only. No accounts, no tracking.</p>
+    </div>
+  </footer>
+  <noscript><div class="wrap"><p>This simulator needs JavaScript turned on.</p></div></noscript>
+</body>
+</html>

@@ -1,0 +1,218 @@
+/* The landing page: it opens the way the iPhone app does, in the dusk campus scene,
+   with the words set on the sky and the street rather than on a flat page in front. */
+
+:root {
+  /* Dusk colors from the app's 3D world (BmetSim/App/World/Kit.swift) */
+  --sky-top: #1C2452;
+  --sky-violet: #78669A;
+  --lamp: #FAEDBD;
+  --warm: #F28C54;
+  --figure: #C7633B;
+  --night: #2A2633;
+  --night-card: #332E3D;
+  --night-line: #4A4357;
+  --night-ink: #F4EDE0;
+  --night-ink2: #B8AEC2;
+}
+
+body.home {
+  background: var(--night);
+  color: var(--night-ink);
+}
+body.home main { padding: 0; }
+
+/* ---------- The scene ---------- */
+
+.scene {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--sky-top);
+}
+.scene-media, .scene-media img, .scene-media video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 60%;
+  z-index: -2;
+}
+.scene-media video { opacity: 0; transition: opacity 400ms ease; }
+.scene-media video.playing { opacity: 1; }
+/* Soft shade so the words read: darker sky at the top, the street fading into the page at the bottom. */
+.scene::before, .scene::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.scene::before { top: 0; height: 42%; background: linear-gradient(to bottom, rgba(16, 19, 48, 0.55), rgba(16, 19, 48, 0)); }
+.scene::after { bottom: 0; height: 46%; background: linear-gradient(to top, var(--night) 4%, rgba(42, 38, 51, 0.82) 38%, rgba(42, 38, 51, 0)); }
+
+.sky {
+  padding: max(28px, env(safe-area-inset-top)) 20px 0;
+  text-shadow: 0 1px 14px rgba(16, 19, 48, 0.55);
+}
+.street {
+  padding: 0 20px calc(26px + env(safe-area-inset-bottom));
+}
+.street .tagline {
+  font-family: var(--serif);
+  font-size: 21px;
+  line-height: 1.3;
+  color: var(--night-ink);
+  max-width: 30ch;
+  margin-bottom: 18px;
+  text-shadow: 0 1px 12px rgba(16, 19, 48, 0.6);
+}
+.street .fine { font-size: 14px; color: var(--night-ink2); margin-top: 12px; }
+
+.btn.go {
+  min-height: 58px;
+  padding: 0 30px;
+  font-size: 18px;
+  background: var(--warm);
+  border-color: var(--warm);
+  color: #231A14;
+  box-shadow: 0 10px 34px rgba(242, 140, 84, 0.35);
+}
+.btn.go:hover { background: #F59A67; }
+
+.replay {
+  position: absolute;
+  right: 16px;
+  top: max(30px, env(safe-area-inset-top));
+  background: rgba(16, 19, 48, 0.35);
+  border: 1px solid rgba(250, 237, 189, 0.35);
+  color: var(--lamp);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 13px;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 300ms ease;
+}
+.replay.shown { opacity: 1; pointer-events: auto; }
+
+/* ---------- The title, as the app draws it: B and S lit along a circuit trace ---------- */
+
+.circuit-title { position: relative; display: inline-block; }
+.circuit-title .word {
+  font-family: var(--serif-big);
+  font-size: 58px;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--lamp);
+  letter-spacing: -0.005em;
+}
+.circuit-title .lit {
+  color: var(--warm);
+  font-weight: 500;
+  text-shadow: 0 0 8px rgba(242, 140, 84, 0.55), 0 0 22px rgba(242, 140, 84, 0.35);
+}
+.circuit-title svg { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+.circuit-title .sub {
+  display: block;
+  font-family: var(--sans);
+  margin-top: 16px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: rgba(250, 237, 189, 0.85);
+  min-height: 1.2em;
+}
+
+/* ---------- Below the scene ---------- */
+
+.below { padding: 8px 0 8px; }
+.below .wrap > section + section { margin-top: 40px; }
+.below h2 { font-size: 28px; color: var(--night-ink); margin-bottom: 12px; }
+.below p { color: var(--night-ink); }
+.below .muted { color: var(--night-ink2); }
+.steps-list { margin: 0; padding-left: 22px; display: grid; gap: 8px; }
+.steps-list li::marker { color: var(--warm); font-weight: 600; }
+.credit {
+  border-top: 1px solid var(--night-line);
+  padding-top: 24px;
+}
+.home footer { border-color: var(--night-line); color: var(--night-ink2); }
+.home footer a { color: var(--night-ink2); }
+.home a { color: var(--warm); }
+.home .btn.go { color: #231A14; }
+
+/* Desktop: the words take the sky at the left, like the app's campus sign */
+@media (min-width: 900px) {
+  .sky { padding: 44px 6vw 0; }
+  .street { padding: 0 6vw 44px; }
+  .circuit-title .word { font-size: 92px; }
+  .circuit-title .sub { font-size: 14px; }
+  .street .tagline { font-size: 26px; }
+  .replay { right: 6vw; top: 48px; }
+  .scene-media video, .scene-media img { object-position: 50% 55%; }
+}
+
+/* ---------- The live 3D world in the scene ---------- */
+
+.scene-world { z-index: -2; opacity: 0; transition: opacity 700ms ease; }
+.scene-world.ready { opacity: 1; }
+.go-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.btn.go-2 {
+  min-height: 58px;
+  padding: 0 24px;
+  font-size: 17px;
+  background: rgba(16, 19, 48, 0.35);
+  border: 1px solid rgba(250, 237, 189, 0.45);
+  color: var(--lamp);
+  display: none;
+}
+body.world-ready .btn.go-2 { display: inline-flex; }
+body.world-ready .scene .sky { visibility: hidden; }
+body.world-ready .replay { display: none; }
+.world-back {
+  position: absolute;
+  left: 16px;
+  top: max(16px, env(safe-area-inset-top));
+  z-index: 5;
+  display: none;
+  background: rgba(16, 19, 48, 0.45);
+  border: 1px solid rgba(250, 237, 189, 0.35);
+  color: var(--lamp);
+  border-radius: 999px;
+  font: 600 14px/1 var(--sans);
+  padding: 10px 16px;
+  cursor: pointer;
+}
+.world-note {
+  position: absolute;
+  left: 50%;
+  bottom: calc(24px + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 5;
+  width: min(92vw, 440px);
+  background: rgba(16, 19, 48, 0.82);
+  border: 1px solid rgba(250, 237, 189, 0.3);
+  color: var(--lamp);
+  border-radius: 16px;
+  padding: 16px 18px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.world-note a { color: var(--warm); font-weight: 600; }
+
+/* Inside the hospital: the scene takes the whole screen, like the app. */
+body.in-world { overflow: hidden; }
+body.in-world .scene { position: fixed; inset: 0; z-index: 50; min-height: 0; height: 100%; }
+body.in-world .scene::before, body.in-world .scene::after, body.in-world .street, body.in-world .sky { display: none; }
+body.in-world .world-back { display: block; }
+body.in-world .w-canvas { touch-action: none; }
+.scene .w-canvas { touch-action: pan-y; }

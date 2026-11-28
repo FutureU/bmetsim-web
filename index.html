@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BmetSim · BMET training simulator</title>
+  <meta name="description" content="A biomedical equipment technician (BMET) training simulator you can try in your browser: take a work order, test a patient monitor, find the fault, fix it and sign off the record.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BmetSim · BMET training simulator">
+  <meta property="og:description" content="Take a work order, test a patient monitor, find the fault, fix it and sign off the record. Runs in the browser, no sign-up.">
+  <meta property="og:url" content="https://futureu.github.io/bmetsim-web/">
+  <meta property="og:image" content="https://futureu.github.io/bmetsim-web/media/hero-landscape-end.jpg">
+  <meta property="og:image:alt" content="A hospital tower with lit oval windows at dusk, in the simulator's 3D world.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://futureu.github.io/bmetsim-web/">
+  <meta name="theme-color" content="#1C2452">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/world.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/build/three.module.js",
+      "./vendor/three/examples/jsm/utils/SkeletonUtils.js": "./js/world/skeleton-stub.js"
+    }
+  }
+  </script>
+  <link rel="preload" as="image" href="media/hero-portrait-start.jpg" media="(max-aspect-ratio: 9/10)">
+  <link rel="preload" as="image" href="media/hero-landscape-start.jpg" media="(min-aspect-ratio: 9/10)">
+  <script type="module" src="js/home.js"></script>
+</head>
+<body class="home">
+  <main>
+    <section class="scene" aria-label="BmetSim">
+      <div class="scene-media" id="scene-media">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce) and (max-aspect-ratio: 9/10)" srcset="media/hero-portrait-end.jpg">
+          <source media="(prefers-reduced-motion: reduce)" srcset="media/hero-landscape-end.jpg">
+          <source media="(max-aspect-ratio: 9/10)" srcset="media/hero-portrait-start.jpg">
+          <img src="media/hero-landscape-start.jpg" alt="A tall hospital tower with rows of lit oval windows at dusk, palm trees and desert plants in front, in the simulator's 3D world." id="scene-still">
+        </picture>
+      </div>
+
+      <div class="world scene-world" id="world" aria-label="The hospital in 3D. Tap the hospital to go in."></div>
+      <button type="button" class="world-back" id="world-back">← Back</button>
+      <div class="world-note" id="world-note" role="status" hidden></div>
+
+      <div class="sky">
+        <h1 class="circuit-title" id="title">
+          <span class="word"><span class="lit" data-letter="B">B</span><span class="rest" data-part="met">met</span><span class="lit" data-letter="S">S</span><span class="rest" data-part="im">im</span></span>
+          <span class="sub" id="title-sub" aria-hidden="true">BIOMEDICAL EQUIPMENT TRAINING</span>
+        </h1>
+      </div>
+
+      <div class="street">
+        <p class="tagline">A BMET training simulator you can try in your browser.</p>
+        <div class="go-row">
+          <a class="btn go" href="workorder.html">Try a work order</a>
+          <a class="btn go-2" href="#campus" id="explore">Explore the hospital</a>
+        </div>
+        <p class="fine">About 5 minutes. Works on a phone. No sign-up.</p>
+      </div>
+
+      <button type="button" class="replay" id="replay">Replay</button>
+    </section>
+
+    <div class="below">
+      <div class="wrap">
+        <section>
+          <h2>What it is</h2>
+          <div class="stack">
+            <p>BmetSim puts you at a hospital biomed bench. You take a work order, test the device with simulated test equipment, find the faulty part, replace it, prove the repair and write up the record.</p>
+            <p>It teaches the habits the job runs on: test against the manufacturer's spec, start from a known input, and document everything.</p>
+            <p>Every reading and limit comes from the real service manual, with the page cited.</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>What you'll do</h2>
+          <ol class="steps-list">
+            <li>Read the work order: a nurse says a patient monitor's SpO2 (blood oxygen) never reads.</li>
+            <li>Test the monitor on the bench and mark each reading Pass or Fail.</li>
+            <li>Find the fault: choose the part to replace.</li>
+            <li>Repair it and retest to prove the fix.</li>
+            <li>Sign off the work-order record.</li>
+          </ol>
+          <p style="margin-top:22px"><a class="btn go" href="workorder.html">Try a work order</a></p>
+        </section>
+
+        <section class="credit">
+          <div class="stack">
+            <p>A student research project. I built it with AI coding tools while studying Biomedical Equipment Technology at Mesa Community College.</p>
+            <p class="muted">The full version is an iPhone app with five devices in a 3D hospital, still in development. The video at the top is that app, recorded as it runs.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>Training simulation. Not for clinical use.</strong></p>
+      <p>An independent student project, not affiliated with or endorsed by any manufacturer or hospital. Product names are trademarks of their owners and are used only to name the equipment being described.</p>
+      <p>Readings and limits are cited to manufacturers' service guides and standards. <a href="sources.html">Sources</a></p>
+      <p>No accounts, no tracking. Progress is saved in your browser only.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+{
+  "_note": "Hand-kept list of the documents behind every number on the site. Each reading's 'source' text in content/*.json is matched to an entry here by its start ('match'). No manuals, page images or copied passages are published: only the facts and where to find them.",
+  "sources": [
+    {
+      "id": "mx450-service-guide",
+      "match": "IntelliVue MX450 Service Guide K.1",
+      "short": "Philips MX450 Service Guide, Release K.1",
+      "author": "Philips Medizin Systeme Böblingen GmbH",
+      "title": "Service Guide, IntelliVue Patient Monitor MX400/MX450/MX500/MX550, Release K.1",
+      "details": "Part number 453564436301. Published in Germany, November 2013.",
+      "usedFor": "Every monitor test, limit and test set-up on this site: safety tests (pp. 47–49), performance tests for ECG, respiration, SpO2, blood pressure and temperature (pp. 62–66), power-on and power-supply checks (pp. 106–108), and the replaceable part names.",
+      "access": "A manufacturer's service document for trained service staff. It is not reproduced or linked here; this site states facts from it and gives page numbers."
+    },
+    {
+      "id": "iec-62353",
+      "match": "IEC 62353 (via Rigel Medical's guide to IEC 62353)",
+      "short": "IEC 62353, via Rigel Medical's practical guide",
+      "author": "International Electrotechnical Commission (IEC)",
+      "title": "IEC 62353, Medical electrical equipment: Recurrent test and test after repair of medical electrical equipment",
+      "details": "Limits taken from Rigel Medical (Seaward Group), \"A Practical Guide to IEC 62353\", Appendix A: pass/fail limits.",
+      "usedFor": "The ground wire resistance limit (0.30 Ω, power cord included; the MX450 service guide gives the same 300 mΩ limit on p. 47) and the patient-part leakage limit for Type CF parts (50 µA).",
+      "access": "The standard is sold by the IEC. Rigel Medical's free guide is offered on the Seaward website.",
+      "link": "https://www.seaward.com/us/support/guides/electrical-safety-testing/18-a-practical-guide-to-iec-62353/",
+      "linkLabel": "Rigel Medical guide page (seaward.com)"
+    },
+    {
+      "id": "alaris-tsm",
+      "match": "Alaris Technical Service Manual (Dec 2010)",
+      "short": "Alaris Technical Service Manual (Dec 2010)",
+      "author": "CareFusion (now BD)",
+      "title": "Technical Service Manual: Alaris PC Unit, Models 8000 and 8015; Alaris Pump Module, Model 8100",
+      "details": "December 2010. Part number 12239273. Supports Guardrails Suite v7 and Guardrails Suite MX v8.",
+      "usedFor": "Every infusion pump test and its set-up: rate accuracy with the rate cal set, fluid-side and patient-side occlusion, air-in-line, door-open, and the part names.",
+      "access": "A manufacturer's service document for trained service staff. It is not reproduced or linked here; this site states facts from it and names the section or table."
+    },
+    {
+      "id": "mhra-infusion",
+      "match": "MHRA Infusion systems",
+      "short": "MHRA, Infusion systems v2.1",
+      "author": "Medicines and Healthcare products Regulatory Agency (UK)",
+      "title": "Infusion systems (Device Bulletin DB 2003(02)), version 2.1",
+      "details": "December 2013. Now archived by the MHRA.",
+      "usedFor": "The pass/fail limit for the pump's flow accuracy check.",
+      "access": "Published by the UK government.",
+      "link": "https://www.gov.uk/government/publications/infusion-systems",
+      "linkLabel": "MHRA publication page (gov.uk)"
+    },
+    {
+      "id": "flogard-guideline",
+      "match": "Flo-Gard",
+      "short": "Baxter Flo-Gard service guideline",
+      "author": "Baxter",
+      "title": "Flo-Gard infusion pump service guideline (refers to the Flo-Gard 6201 Service Manual)",
+      "details": "A service-check guideline for Baxter's Flo-Gard volumetric pumps.",
+      "usedFor": "The 6–9 psi window used as a typical patient-side occlusion pressure. The Alaris's own test procedure is followed; this number is a cross-check, not the Alaris's specification.",
+      "access": "Not reproduced or linked here."
+    },
+    {
+      "id": "general-practice",
+      "match": "Standard",
+      "short": "General bench practice",
+      "author": "",
+      "title": "General bench practice (not from one manual page)",
+      "details": "Used for the alarm-and-speaker check, the battery run check and the one-lead-at-a-time leads-off check.",
+      "usedFor": "Checks every biomed shop does on a monitor. No exact numbers on this site are claimed from a manual for these; they are marked \"Standard PM check\" or \"Standard lead-set check\" wherever they appear.",
+      "access": ""
+    }
+  ]
+}
