@@ -1,0 +1,13 @@
+{
+  "_note": "Portfolio categories, in the order employers see them. An empty category shows as documentation in progress.",
+  "categories": [
+    { "id": "ele111", "name": "ELE 111 DC and AC circuit labs" },
+    { "id": "dmm", "name": "Digital multimeter measurements" },
+    { "id": "troubleshooting", "name": "Electrical troubleshooting" },
+    { "id": "amplifier", "name": "Amplifier inspection and fuse replacement" },
+    { "id": "capacitor-safety", "name": "Capacitor discharge safety" },
+    { "id": "networking", "name": "Cisco networking and Packet Tracer labs" },
+    { "id": "medical-equipment", "name": "Medical equipment inspection and repair" },
+    { "id": "software", "name": "Training tools and software" }
+  ]
+}

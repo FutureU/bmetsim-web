@@ -1,0 +1,108 @@
+{
+  "_note": "From Kingston's resume PDF (2026-12-01), in his words. Never add a phone number or street address. Left off on purpose: the phone number; Intermediate Algebra (his call, until his CLEP result); the GPA (it changes when fall grades post; his call to add it back). 'this spring' became 'in Spring 2027' so it can't go stale.",
+  "objective": "Looking for an early-morning, part-time role where I can work hands-on with medical equipment or electronics while I finish my Biomedical Equipment Technology certificate in Spring 2027.",
+  "skills": [
+    [
+      "Electronics",
+      "DC circuits, resistor color codes from memory, safe capacitor discharge, finding wiring faults."
+    ],
+    [
+      "Safety training",
+      "Facility maintenance training at my congregation, plus a hands-on run-through: checked outlets for faults, practiced lockout/tagout and filled out preventive maintenance reports."
+    ],
+    [
+      "Tools",
+      "Multimeter, bench power supply, breadboard, oscilloscope (basic), soundboard and mic systems."
+    ],
+    [
+      "Certification",
+      "Food handler card."
+    ]
+  ],
+  "education": [
+    {
+      "what": "Mesa Community College, Mesa, AZ",
+      "when": "Expected Spring 2027",
+      "sub": "Certificate, Biomedical Equipment Technology",
+      "points": [
+        [
+          "Completed",
+          "Introduction to Networks (Cisco); Medical Terminology (Rio Salado College)."
+        ],
+        [
+          "Fall 2026",
+          "DC/AC Circuit Analysis; Human Anatomy and Physiology."
+        ],
+        [
+          "Spring 2027",
+          "Solid State Devices; Digital Logic."
+        ],
+        [
+          "Lab work",
+          "Build parallel DC circuits fast on a breadboard and measure them; some oscilloscope use."
+        ]
+      ]
+    },
+    {
+      "what": "Penn Foster High School (online)",
+      "when": "2026",
+      "sub": "High School Diploma",
+      "points": []
+    }
+  ],
+  "projects": [
+    {
+      "what": "BmetSim",
+      "when": "2026, in progress",
+      "points": [
+        "A BMET training simulator I built with AI coding tools: work an order, test a device, find the fault, document the repair."
+      ],
+      "links": [
+        {
+          "label": "Open the simulator",
+          "href": "simulator.html"
+        },
+        {
+          "label": "Project record PRJ-001",
+          "href": "project.html?id=PRJ-001"
+        }
+      ]
+    },
+    {
+      "what": "Music gear",
+      "points": [
+        "Opened my amp, safely discharged the capacitors on its internal board without stressing the parts, checked it with a multimeter and replaced its fuses. Wired my own pedal board."
+      ]
+    }
+  ],
+  "work": [
+    {
+      "what": "Line Cook, Liberty Market, Gilbert, AZ",
+      "when": "2024–Present",
+      "points": [
+        "Have worked every station in the kitchen: meats on the flattop, pizza, salad and dish.",
+        "Keep my station moving through dinner rushes with 7 to 10 tickets on the wall.",
+        "Train new cooks, mostly on pizza, sometimes at a manager’s request. Also trusted with opening, closing, prep lists and covering shifts.",
+        "Haven’t called out in over a year; I trade shifts instead. Before college I picked up extra shifts every week."
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "what": "Audio/Video Volunteer, Local Christian congregation, Gilbert, AZ",
+      "when": "2021–Present",
+      "points": [
+        "Run the soundboard, mics, video and Zoom for meetings, and have everything set up before people arrive.",
+        "Track down and fix bad mic ports and wiring problems."
+      ]
+    },
+    {
+      "what": "Community Outreach Volunteer, Gilbert, AZ",
+      "when": "Ongoing",
+      "points": [
+        "Part of a worldwide volunteer Bible education effort. I talk with people respectfully, with no obligation.",
+        "Set my own schedule of visits and keep it, often starting at 7:00 a.m. several days a week."
+      ]
+    }
+  ]
+}

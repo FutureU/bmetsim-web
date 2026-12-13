@@ -1,0 +1,62 @@
+{
+  "_note": "Kingston's education and training, from his resume (2026-12-01). Course codes are left empty until he confirms them. Math is left off until his CLEP College Algebra result (his call, 2026-12-01).",
+  "program": [
+    [
+      "Program",
+      "Biomedical Equipment Technology"
+    ],
+    [
+      "School",
+      "Mesa Community College, Mesa, Arizona"
+    ],
+    [
+      "Credential",
+      "Certificate, expected Spring 2027"
+    ],
+    [
+      "High school",
+      "Penn Foster High School (online), diploma 2026"
+    ]
+  ],
+  "courses": [
+    {
+      "code": null,
+      "title": "Introduction to Networks (Cisco)",
+      "status": "Completed",
+      "term": null
+    },
+    {
+      "code": null,
+      "title": "Medical Terminology (Rio Salado College)",
+      "status": "Completed",
+      "term": null
+    },
+    {
+      "code": null,
+      "title": "DC/AC Circuit Analysis",
+      "status": "In progress",
+      "term": "Fall 2026"
+    },
+    {
+      "code": null,
+      "title": "Human Anatomy and Physiology",
+      "status": "In progress",
+      "term": "Fall 2026"
+    },
+    {
+      "code": null,
+      "title": "Solid State Devices",
+      "status": "Planned",
+      "term": "Spring 2027"
+    },
+    {
+      "code": null,
+      "title": "Digital Logic",
+      "status": "Planned",
+      "term": "Spring 2027"
+    }
+  ],
+  "training": [],
+  "certifications": [],
+  "manufacturer": []
+}

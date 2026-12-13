@@ -1,0 +1,18 @@
+{
+  "_note": "Kingston's own facts. Fields set to null are not published until he provides them.",
+  "name": "Kingston Cottone",
+  "title": "BMET student",
+  "program": "Biomedical Equipment Technology, Mesa Community College",
+  "credential": "Certificate",
+  "expected": "Spring 2027",
+  "seeking": "An early-morning, part-time role working hands-on with medical equipment or electronics while I finish my certificate",
+  "location": "Gilbert, AZ",
+  "email": "kingstoncottone@icloud.com",
+  "linkedin": null,
+  "resume": null,
+  "intro": [
+    "I'm a Biomedical Equipment Technology student at Mesa Community College, finishing my certificate in Spring 2027. I'm looking for an early-morning, part-time role where I can work hands-on with medical equipment or electronics while I finish.",
+    "This site documents my work the way the job documents it: what I tested, what I measured against the specification, what I found, and how I verified the fix. Every entry says whether it was a physical project, supervised coursework, or a simulated exercise."
+  ],
+  "introStatus": "draft for Kingston's review (goal matched to his resume, 2026-12-01)"
+}

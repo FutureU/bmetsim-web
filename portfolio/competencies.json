@@ -1,0 +1,15 @@
+{
+  "_note": "The ten competencies employers look for, in plain words. Entries link to these by id.",
+  "competencies": [
+    { "id": "electrical-measurement", "name": "Electrical measurement", "plain": "Using meters and analyzers correctly: voltage, current, resistance, leakage." },
+    { "id": "circuit-analysis", "name": "Circuit analysis", "plain": "Working out what a circuit should do (Ohm's law, series and parallel, AC and DC) and comparing it with what it does." },
+    { "id": "troubleshooting", "name": "Systematic troubleshooting", "plain": "Reproducing a complaint, testing in a logical order, finding the failed part, and proving the repair." },
+    { "id": "documentation", "name": "Technical documentation", "plain": "Recording findings, measurements, actions and verification so another technician can follow them." },
+    { "id": "electrical-safety", "name": "Electrical safety", "plain": "Protective earth, leakage current limits, safe meter use, and discharging stored energy." },
+    { "id": "preventive-maintenance", "name": "Preventive maintenance principles", "plain": "Scheduled inspection and performance testing against the manufacturer's procedure." },
+    { "id": "medical-terminology", "name": "Medical terminology", "plain": "The language of the clinical areas the equipment serves." },
+    { "id": "anatomy-physiology", "name": "Anatomy and physiology", "plain": "How the body works, so the measurements a device makes mean something." },
+    { "id": "networking", "name": "Network connectivity", "plain": "IP addressing, switching and troubleshooting the networks medical devices connect to." },
+    { "id": "equipment-fundamentals", "name": "Medical equipment fundamentals", "plain": "What monitors, pumps and other devices measure or deliver, and how they fail." }
+  ]
+}

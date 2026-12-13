@@ -1,0 +1,53 @@
+{
+  "id": "PRJ-001",
+  "type": "project",
+  "kind": "independent",
+  "category": "software",
+  "status": "published",
+  "title": "BmetSim: a BMET training simulator",
+  "date": "Fall 2026",
+  "summary": "A training simulator, built with AI coding tools, where you take a work order, test a device with simulated test equipment, find the fault, replace the part and document the repair.",
+  "objective": "Practice the BMET work-order loop on current equipment before working on it in a hospital, with every test, set-up and limit taken from the manufacturer's service documentation.",
+  "equipment": [
+    "Swift, SwiftUI and RealityKit (the iPhone app)",
+    "HTML, CSS, JavaScript and three.js (the web version)",
+    "Claude Code, an AI coding tool",
+    "Manufacturers' service manuals for each modeled device (cited, not reproduced)"
+  ],
+  "principles": [
+    "Electrical safety testing to IEC 62353: protective earth resistance and leakage current",
+    "Patient monitor measurements: ECG, SpO2, non-invasive blood pressure and temperature",
+    "Infusion pump performance: rate accuracy, occlusion, air-in-line and door alarms",
+    "Corrective and preventive maintenance work orders"
+  ],
+  "media": [
+    { "src": "portfolio/media/bmetsim/monitor-bench.jpg", "type": "screenshot", "alt": "The simulator's 3D service cart with a patient monitor, safety analyzer, patient simulator and manometer. Text above the machine reads 'Work order: SpO2 never reads', with lines pointing from words to the parts they name.", "caption": "The patient monitor bench in the web version, during the 'SpO2 never reads' work order." },
+    { "src": "portfolio/media/bmetsim/pump-bench.jpg", "type": "screenshot", "alt": "The simulator's infusion pump on the service cart, with an IV bag on a pole, the set running through the pump module, and a graduated burette partly filled with blue fluid.", "caption": "The infusion pump bench running a rate accuracy check into the rate cal set." },
+    { "src": "portfolio/media/bmetsim/campus-street.jpg", "type": "screenshot", "alt": "A hospital tower with rows of lit oval windows at dusk, palm trees and desert plants in front.", "caption": "The simulator's 3D hospital, where each room holds its own sims." }
+  ],
+  "method": [
+    "Chose devices in current hospital use: a Philips IntelliVue MX450 patient monitor, a BD Alaris 8015/8100 infusion pump, a Valleylab FT10 electrosurgical unit, a Puritan Bennett 840 ventilator and a ZOLL R Series defibrillator.",
+    "Took each test, its set-up and its limit from the device's service documentation, and cited the page or table beside every reading.",
+    "Modeled faults by the part that fails, so every test result follows from which parts are faulty and replacing the part clears it.",
+    "Built hands-on benches where the learner plugs in cables, presses keys and reads the instruments to run each test."
+  ],
+  "verification": "The iPhone app's core logic has 88 automated tests. In the web version, every patient monitor and infusion pump lesson was played through to the end by an automated script in November 2026.",
+  "safety": [
+    "Training simulation only. Not for clinical use.",
+    "No manufacturer documents, logos or hospital names are published; device names are used only to identify the equipment described."
+  ],
+  "skills": [
+    "Reading and applying manufacturer service documentation",
+    "Electrical safety test procedures (IEC 62353)",
+    "Structuring troubleshooting as test, isolate, replace, verify",
+    "Writing technical steps in plain language",
+    "Directing AI coding tools to build and test software"
+  ],
+  "lessons": [],
+  "links": [
+    { "label": "Open the simulator", "href": "simulator.html" },
+    { "label": "Sources behind every reading", "href": "sources.html" }
+  ],
+  "notApplicable": ["symptoms", "measurements", "actions"],
+  "competencies": ["documentation", "electrical-safety", "preventive-maintenance", "troubleshooting", "equipment-fundamentals"]
+}

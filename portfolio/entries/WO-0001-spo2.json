@@ -1,0 +1,27 @@
+{
+  "id": "WO-0001",
+  "type": "record",
+  "kind": "simulated",
+  "category": "medical-equipment",
+  "status": "published",
+  "title": "SpO2 never reads",
+  "summary": "Corrective maintenance on a patient monitor showing dashes for SpO2: tested, isolated to the finger sensor, replaced and verified.",
+  "record": {
+    "workType": "Corrective maintenance",
+    "equipment": "Patient monitor",
+    "manufacturer": "Philips",
+    "model": "IntelliVue MX450",
+    "disposition": "Returned to service (simulated)"
+  },
+  "simulator": {
+    "content": "monitor",
+    "lesson": "monitor-1",
+    "step": "spo2-dashes",
+    "faultState": "monitor|spo2SensorFailed",
+    "fixedState": "monitor|",
+    "asFound": ["spo2", "ecgRate", "nibpAt200", "temperature"],
+    "verify": ["spo2"],
+    "part": "spo2Sensor"
+  },
+  "competencies": ["troubleshooting", "documentation", "equipment-fundamentals"]
+}

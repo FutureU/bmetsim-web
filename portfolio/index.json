@@ -1,0 +1,73 @@
+{
+  "_note": "Written by scripts/portfolio.py check. Do not edit by hand.",
+  "entries": [
+    {
+      "id": "PRJ-001",
+      "file": "PRJ-001-bmetsim.json",
+      "type": "project",
+      "kind": "independent",
+      "category": "software",
+      "title": "BmetSim: a BMET training simulator",
+      "summary": "A training simulator, built with AI coding tools, where you take a work order, test a device with simulated test equipment, find the fault, replace the part and document the repair.",
+      "date": "Fall 2026",
+      "competencies": [
+        "documentation",
+        "electrical-safety",
+        "preventive-maintenance",
+        "troubleshooting",
+        "equipment-fundamentals"
+      ],
+      "current": false,
+      "updated": null,
+      "record": null
+    },
+    {
+      "id": "WO-0001",
+      "file": "WO-0001-spo2.json",
+      "type": "record",
+      "kind": "simulated",
+      "category": "medical-equipment",
+      "title": "SpO2 never reads",
+      "summary": "Corrective maintenance on a patient monitor showing dashes for SpO2: tested, isolated to the finger sensor, replaced and verified.",
+      "date": null,
+      "competencies": [
+        "troubleshooting",
+        "documentation",
+        "equipment-fundamentals"
+      ],
+      "current": false,
+      "updated": null,
+      "record": {
+        "workType": "Corrective maintenance",
+        "manufacturer": "Philips",
+        "model": "IntelliVue MX450",
+        "disposition": "Returned to service (simulated)"
+      }
+    },
+    {
+      "id": "WO-0002",
+      "file": "WO-0002-pump-flow.json",
+      "type": "record",
+      "kind": "simulated",
+      "category": "medical-equipment",
+      "title": "Flow accuracy out of specification at PM",
+      "summary": "Preventive maintenance on an infusion pump found it delivering 8.8% low; the pumping mechanism was replaced and the flow retested within specification.",
+      "date": null,
+      "competencies": [
+        "preventive-maintenance",
+        "troubleshooting",
+        "documentation",
+        "electrical-safety",
+        "equipment-fundamentals"
+      ],
+      "current": false,
+      "updated": null,
+      "record": {
+        "workType": "Preventive maintenance",
+        "manufacturer": "BD (Alaris)",
+        "model": "Alaris PC unit 8015 with 8100 pump module",
+        "disposition": "Returned to service (simulated)"
+      }
+    }
+  ]
+}

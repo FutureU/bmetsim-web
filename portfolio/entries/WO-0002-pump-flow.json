@@ -1,0 +1,28 @@
+{
+  "id": "WO-0002",
+  "type": "record",
+  "kind": "simulated",
+  "category": "medical-equipment",
+  "status": "published",
+  "title": "Flow accuracy out of specification at PM",
+  "summary": "Preventive maintenance on an infusion pump found it delivering 8.8% low; the pumping mechanism was replaced and the flow retested within specification.",
+  "record": {
+    "workType": "Preventive maintenance",
+    "equipment": "Large-volume infusion pump",
+    "manufacturer": "BD (Alaris)",
+    "model": "Alaris PC unit 8015 with 8100 pump module",
+    "reported": "Scheduled preventive maintenance.",
+    "disposition": "Returned to service (simulated)"
+  },
+  "simulator": {
+    "content": "pump",
+    "lesson": "pump-2",
+    "causeStep": "find-flow",
+    "faultState": "pump|wornMechanism",
+    "fixedState": "pump|",
+    "asFound": ["groundResistance", "equipmentLeakage", "patientLeakage", "selfTest", "flowAccuracy"],
+    "verify": ["flowAccuracy"],
+    "part": "mechanism"
+  },
+  "competencies": ["preventive-maintenance", "troubleshooting", "documentation", "electrical-safety", "equipment-fundamentals"]
+}
